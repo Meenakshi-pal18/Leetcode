@@ -322,6 +322,7 @@
 |  |
 | ------- |
 | [0046-permutations](https://github.com/Meenakshi-pal18/Leetcode/tree/master/0046-permutations) |
+| [0077-combinations](https://github.com/Meenakshi-pal18/Leetcode/tree/master/0077-combinations) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/Meenakshi-pal18/Leetcode/tree/master/3348-smallest-divisible-digit-product-ii) |
 ## Number Theory
 |  |
