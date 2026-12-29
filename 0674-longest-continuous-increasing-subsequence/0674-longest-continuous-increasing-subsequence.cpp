@@ -6,15 +6,15 @@ public:
         int n=nums.size();
         for(int i=1;i<n;i++){         
                 if(nums[i]>nums[i-1]){
-                    len++;
-                     cnt=max(len,cnt);
+                    cnt++;
+                     len=max(len,cnt);
                 }
                 else{
-                   len=1;
+                   cnt=1;
                     
                 }
         }
         
-        return cnt;
+        return len;
     }
 };
