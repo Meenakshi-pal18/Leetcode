@@ -83,6 +83,7 @@
 | [0486-predict-the-winner](https://github.com/Meenakshi-pal18/Leetcode/tree/master/0486-predict-the-winner) |
 | [0496-next-greater-element-i](https://github.com/Meenakshi-pal18/Leetcode/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Meenakshi-pal18/Leetcode/tree/master/0503-next-greater-element-ii) |
+| [0674-longest-continuous-increasing-subsequence](https://github.com/Meenakshi-pal18/Leetcode/tree/master/0674-longest-continuous-increasing-subsequence) |
 | [0733-flood-fill](https://github.com/Meenakshi-pal18/Leetcode/tree/master/0733-flood-fill) |
 | [0735-asteroid-collision](https://github.com/Meenakshi-pal18/Leetcode/tree/master/0735-asteroid-collision) |
 | [0904-fruit-into-baskets](https://github.com/Meenakshi-pal18/Leetcode/tree/master/0904-fruit-into-baskets) |
